@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="form-box">
+    <h2>Registration Form</h2>
+
+    <form id="registrationForm">
+
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="text" name="fatherName" placeholder="Father Name" required>
+      <input type="text" name="city" placeholder="City" required>
+
+      <div class="gender">
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+      </div>
+
+      <textarea name="address" placeholder="Address" required></textarea>
+
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="whatsapp" placeholder="WhatsApp Number">
+      <input type="text" name="instagram" placeholder="Instagram ID">
+      <input type="text" name="linkedin" placeholder="LinkedIn Profile">
+      <input type="text" name="twitter" placeholder="Twitter ID">
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="responseMsg"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
